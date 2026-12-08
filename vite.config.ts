@@ -9,11 +9,11 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/gomi-touban/',
-        name: 'ごみの日',
-        short_name: 'ごみの日',
+        name: 'Trash Duty',
+        short_name: 'Trash Duty',
         description:
-          'ごみの日を自分で登録するカレンダー。無料・広告なし・ログイン不要・オフライン対応。A personal trash-day calendar you fill in yourself — free, no ads, no login, offline.',
-        lang: 'ja',
+          'A personal trash-day calendar you fill in yourself — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#166534',
         background_color: '#F3F8F4',
         display: 'standalone',

@@ -26,7 +26,7 @@ const DEFAULTS: Cat[] = [
 
 function fresh(): State {
   return {
-    lang: 'ja',
+    lang: 'en',
     categories: DEFAULTS.map((c) => ({ ...c })),
     rules: [],
     form: { categoryId: 'burn', kind: 'weekly', weekday: 1, dates: [] },
@@ -62,7 +62,7 @@ function sanitize(s: State): State {
   const form = s.form && isKind(s.form.kind) ? s.form : base.form;
   const categoryId = ids.has(form.categoryId) ? form.categoryId : cats[0].id;
   return {
-    lang: s.lang === 'en' ? 'en' : 'ja',
+    lang: s.lang === 'ja' ? 'ja' : 'en',
     categories: cats,
     rules,
     form: {
