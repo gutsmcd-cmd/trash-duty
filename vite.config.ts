@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/gomi-touban/',
+        id: '/trash-duty/',
         name: 'Trash Duty',
         short_name: 'Trash Duty',
         description:
